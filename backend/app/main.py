@@ -15,6 +15,8 @@ from app.api.routes.tasks import router as tasks_router
 from app.core.config import settings
 
 
+import utils.transport
+import utils.session
 def create_app() -> FastAPI:
     app = FastAPI(
         title=settings.app_name,
